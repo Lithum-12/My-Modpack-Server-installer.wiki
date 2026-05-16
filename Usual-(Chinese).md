@@ -118,7 +118,6 @@ eula=true
 com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'create:crushing'
 	at net.minecraft.world.item.crafting.RecipeManager.m_220253_(RecipeManager.java:170) ~[server-1.20.1-20230612.114412-srg.jar%23309!/:?]
 	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
-
 ```
 
 此问题是由大陆地区玩家无法连接 Quark 赞助者列表导致，由于是异步，因此不会导致服务端线程卡死。
@@ -130,7 +129,7 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'create:
 ### 1. 下载文件
 
 ```bash
-wget https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.sh
+wget https://github.com/Lithum-12/My-Modpack-Server-installer/tree/main/HopeAndDespair_Server/指定版本/AutoRun.sh
 ```
 
 ### 2. 运行脚本
