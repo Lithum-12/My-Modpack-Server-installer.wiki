@@ -20,7 +20,7 @@
 
 服务端需要 **Java 17 或更高版本**。
 
-打开命令行（Windows 按 `Win+R` 输入 `cmd`），输入以下命令检查：
+打开命令行/终端，输入以下命令检查：
 
 ```
 java -version
@@ -105,7 +105,7 @@ eula=true
 
 双击运行 `run.bat`。
 
-首次启动 Forge 需加载所有 Mod，耗时约 2~5 分钟，请耐心等待。出现以下提示即表示启动成功：
+首次启动 Forge 较慢，请耐心等待。出现以下提示即表示启动成功：
 
 ```
 [Server thread/INFO]: Done! For help, type "help"
@@ -128,10 +128,23 @@ com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'create:
 
 ### 1. 下载文件
 
+同上，在网络不好的情况下可以提前下载可选文件。
+
+**必须下载：**
+
 ```bash
 wget https://github.com/Lithum-12/My-Modpack-Server-installer/tree/main/HopeAndDespair_Server/指定版本/AutoRun.sh
 ```
 
+**可选下载：**
+
+```bash
+wget https://github.com/nothub/mrpack-install/releases/download/v0.16.10/mrpack-install-linux
+```
+
+```bash
+wget https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.13/forge-1.20.1-47.4.13-installer.jar
+```
 ### 2. 运行脚本
 
 ```bash
