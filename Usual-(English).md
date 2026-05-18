@@ -10,29 +10,38 @@ The server is based on **Forge 1.20.1-47.4.13**, bundled with a mod list and con
 
 If your network cannot access GitHub or the Forge website, the script supports skipping files that already exist. You can download them manually in advance and place them in the server folder — the script will not re-download them.
 
+### Version Compatibility
+
+| Modpack | Forge | Script |
+|:---:|:---:|:---:|
+| 19.3.104/141 | 47.4.13 | 1.1, 1.3 |
+| 19.3.142-Canary | 47.4.13 | 2.1, 2.8, 2.11 |
+
 ## Prerequisites
 
 ### System Requirements
 
 **Minimum**
 
+Running below minimum specs will significantly impact server stability. This configuration can only support 2 players comfortably.
+
+Some older Linux distributions do not include Java 17 by default and will require manual installation.
+
 - Dual-core processor, 2.2 GHz or above
 - 4 GB RAM, with 2.5 GB allocated to Java
 - 5 GB storage, SSD recommended
 - Windows 8 / Server 2012 or later, 64-bit
-- Ubuntu 16.04 / CentOS 7 / Debian 10 / Rocky 7 or later, 64-bit
-
-> ❌ Running below minimum specs will significantly impact server stability. Some older Linux distributions do not include Java 17 by default and will require manual installation.
+- Ubuntu 16.04 / CentOS 7 / Debian 10 / Rocky Linux 7 or later, 64-bit
 
 **Recommended**
+
+With default settings, this configuration can support 10 players comfortably.
 
 - AMD Ryzen 5 5600, 4.2 GHz, 6 cores
 - 16 GB DDR4 3200 MT/s
 - 250 GB SSD
 - Windows Server 2022
 - Ubuntu 22.04 LTS
-
-> ✅ With default settings, this configuration can support 10 players comfortably.
 
 ### Install Java
 
@@ -44,7 +53,7 @@ Open a terminal or command prompt and run:
 java -version
 ```
 
-If the version is 17 or above, you're good to go. If the command is not found, download and install Java 17 from [[Adoptium](https://adoptium.net/)](https://adoptium.net/). Make sure to check "Add to PATH" during installation.
+If the version is 17 or above, you're good to go. If the command is not found, download and install Java 17 from [Adoptium](https://adoptium.net/). Make sure to check "Add to PATH" during installation.
 
 ### Create a Server Folder
 
@@ -54,7 +63,7 @@ Create a new folder as the server directory. Follow these naming rules:
 - ❌ No Chinese characters
 - ❌ No spaces or special characters other than underscores
 
-> ⚠️ **Avoid placing the folder on the C: drive root.** Use D: or another drive to avoid permission issues.
+> ⚠️ **Avoid placing the folder on the C: drive root.** Use D: or another drive to avoid UAC and directory permission issues.
 
 ---
 
@@ -65,11 +74,11 @@ Create a new folder as the server directory. Follow these naming rules:
 Download the required files from the links below:
 
 **Required:**
-- [[AutoRun.bat v2.8](https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.bat)](https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.bat)
+- [AutoRun.bat v2.11](https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.bat)
 
 **Optional — download in advance if your network is unstable (the script will skip existing files):**
-- [[mrpack-install v0.16.10](https://github.com/nothub/mrpack-install/releases/download/v0.16.10/mrpack-install-windows.exe)](https://github.com/nothub/mrpack-install/releases/download/v0.16.10/mrpack-install-windows.exe)
-- [[Forge 1.20.1-47.4.13 Installer](https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.13/forge-1.20.1-47.4.13-installer.jar)](https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.13/forge-1.20.1-47.4.13-installer.jar)
+- [mrpack-install v0.16.10](https://github.com/nothub/mrpack-install/releases/download/v0.16.10/mrpack-install-windows.exe)
+- [Forge 1.20.1-47.4.13 Installer](https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.13/forge-1.20.1-47.4.13-installer.jar)
 
 ### 2. Organize Files
 
@@ -162,7 +171,7 @@ Download in advance if your network is unstable.
 
 **Required:**
 
-AutoRun.sh, version 2.8
+AutoRun.sh, version 2.11
 
 ```bash
 wget https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.sh
@@ -206,13 +215,19 @@ chmod +x AutoRun.sh
 ./AutoRun.sh
 ```
 
-If the server files are in a root-owned directory, run with `sudo` to avoid permission issues.
-
 Deployment is complete when you see:
 
 ```
 Done. Run run.sh to start the server.
 ```
+
+If you see `Failed` or the following warning, re-run the script:
+
+```
+Warn: One or more files failed to download, server may be missing some mods or configs.
+```
+
+If the server files are in a root-owned directory, run with `sudo` to avoid permission issues.
 
 ### 4. Accept the EULA
 
@@ -247,7 +262,7 @@ The first launch may take a few minutes. The server is ready when you see:
 ## FAQ
 
 **Q: The script stopped with a `Failed` error.**  
-Check your network connection or use a VPN, then re-run the script. Already downloaded files will be skipped.
+Check your network connection or try a different network, then re-run the script. Already downloaded files will be skipped.
 
 **Q: `java` is not recognized as a command.**  
 Java is not installed or not added to PATH. Install Java 17 and make sure to check "Add to PATH" during installation. Re-open the terminal after installation and try again.
