@@ -74,7 +74,7 @@ Create a new folder as the server directory. Follow these naming rules:
 Download the required files from the links below:
 
 **Required:**
-- [AutoRun.bat v2.11](https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.bat)
+- [AutoRun.bat v2.11](https://github.com/Lithum-12/My-Modpack-Server-installer/blob/main/HopeAndDespair_Server/19.3.142-Canary/AutoRun.bat)
 
 **Optional — download in advance if your network is unstable (the script will skip existing files):**
 - [mrpack-install v0.16.10](https://github.com/nothub/mrpack-install/releases/download/v0.16.10/mrpack-install-windows.exe)
