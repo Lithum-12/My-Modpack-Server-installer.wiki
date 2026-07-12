@@ -75,7 +75,7 @@ java -version
 从下方链接下载部署所需文件：
 
 **必须下载：**
-- [AutoRun.bat v2.11](https://github.com/Lithum-12/My-Modpack-Server-installer/raw/main/HopeAndDespair_Server/AutoRun.bat)
+- [AutoRun.bat v2.11](https://github.com/Lithum-12/My-Modpack-Server-installer/blob/main/HopeAndDespair_Server/19.3.142-Canary/AutoRun.bat)
 
 **网络不佳时提前手动下载（可选，脚本会自动跳过已存在的文件）：**
 - [mrpack-install v0.16.10](https://github.com/nothub/mrpack-install/releases/download/v0.16.10/mrpack-install-windows.exe)
