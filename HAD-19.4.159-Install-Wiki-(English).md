@@ -1,5 +1,3 @@
----
-
 # Hope And Despair Server Setup Guide
 
 ## Preface
