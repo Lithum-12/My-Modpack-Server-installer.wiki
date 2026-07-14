@@ -215,8 +215,6 @@ ls
 ```
 HopeAndDespair_Server/
     AutoRun.sh
-    .modremover
-    .configremover
     Hope and despair 19.4.159.mrpack   ← 可选，网络不佳时手动放入
     mrpack-install-linux               ← 可选，网络不佳时手动放入
     forge-1.20.1-47.4.13-installer.jar ← 可选，网络不佳时手动放入
