@@ -2,6 +2,8 @@
 
 ## Preface
 
+> 📣 This tutorial might be outdated. Please check your modpack version.
+
 > ⚠️ This guide only applies to version 19.3.142-Canary. Do not mix versions.
 
 Official server support has been available since version 19.3.104/141.
